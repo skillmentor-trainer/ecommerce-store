@@ -4,17 +4,19 @@ An online store for shoes, where customers can browse by category, pick their si
 
 This is my first GitHub project.
 
-> **Status: planning.** There is no application code in this repository yet. The features below are what I plan to build, and I will tick them off as they are finished.
+> **Status: early.** The landing page is built and uses sample shoes, prices and stock. Customers can't order yet. The list below shows what is done and what is planned.
 
-## Planned features
+## Features
 
 ### For customers
 
-- [ ] Home page with featured shoes and new arrivals
-- [ ] Browse by category: men, women, kids, sports, casual and formal
+- [x] Landing page that works on phones, tablets and computers
+- [x] Browse by category: men, women, kids, sports, casual and formal
+- [x] Pick a size and see only the shoes in stock in that size
+- [x] Size guide that turns foot length into an EU size
 - [ ] Search by name or brand
-- [ ] Filter by size, colour, brand and price
-- [ ] Product page with photos, description, price and a size guide
+- [ ] Filter by colour, brand and price
+- [ ] Product page with photos, description and price
 - [ ] Stock shown for each size, so sold-out sizes can't be ordered
 - [ ] Shopping cart: add, remove and change quantity
 - [ ] Checkout with delivery details and an order summary
@@ -39,7 +41,15 @@ The same shoe is sold in many sizes and colours, and each combination has its ow
 
 ## Tech stack
 
-Not decided yet. This section will list the language, framework and database once they are chosen.
+The landing page is plain HTML, CSS and JavaScript, with no framework. Its fonts load from Google Fonts.
+
+| File | What it holds |
+| --- | --- |
+| `index.html` | The page and its text |
+| `styles.css` | Colours, fonts and layout |
+| `script.js` | The shoes, the currency, the drawings and the filters |
+
+The server and database for orders and accounts are not decided yet.
 
 ## Getting started
 
@@ -50,13 +60,15 @@ git clone https://github.com/skillmentor-trainer/ecommerce-store.git
 cd ecommerce-store
 ```
 
-There is nothing to install or run yet. Setup steps will be added here with the first working version.
+Then open `index.html` in your browser. There is nothing to install.
+
+To change the shoes, prices or stock, edit the `SHOES` list at the top of `script.js`.
 
 ## Roadmap
 
-1. Choose the tech stack and set up the project
-2. Build the product list and product pages
-3. Add search and filters
+1. Replace the sample shoes with the real range
+2. Choose the server and database
+3. Build the product pages, search and the remaining filters
 4. Add the cart and checkout
 5. Add customer accounts and order history
 6. Add the store owner's pages

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shoe Store</title>
+  <meta name="description" content="Shoes for men, women and kids. Pick your size and see only the pairs in stock for you.">
+  <meta name="theme-color" content="#d42d18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top band">
+    <a class="logo" href="#main">Shoe Store</a>
+    <nav aria-label="Main">
+      <a href="#categories">Categories</a>
+      <a href="#shoes">Shoes</a>
+      <a href="#size-guide">Size guide</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero band" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">What size are you?</h1>
+        <p>Pick your EU size once and see only the shoes we have in stock for you.</p>
+      </div>
+
+      <div class="hero-art" id="hero-art"></div>
+
+      <div class="picker">
+        <div class="group" role="group" aria-label="Size range" id="range-buttons">
+          <button type="button" data-range="adult" aria-pressed="true">Adults</button>
+          <button type="button" data-range="kids" aria-pressed="false">Kids</button>
+        </div>
+        <div class="sizes" role="group" aria-label="EU size" id="size-buttons"></div>
+        <a class="cta" href="#shoes" id="hero-cta">See all shoes</a>
+      </div>
+    </section>
+
+    <section id="categories" aria-labelledby="categories-title">
+      <div class="band slim"><h2 id="categories-title">Shop by category</h2></div>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section class="band" id="shoes" aria-labelledby="shoes-title">
+      <h2 id="shoes-title">Shoes</h2>
+      <div class="filters">
+        <div class="group wrap" role="group" aria-label="Category" id="category-buttons"></div>
+        <button type="button" class="clear" id="clear-size" hidden></button>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <ul class="grid" id="grid"></ul>
+      <p class="note">These are sample shoes, prices and stock, shown until the real range is added.</p>
+    </section>
+
+    <section class="guide band" id="size-guide" aria-labelledby="guide-title">
+      <div>
+        <h2 id="guide-title">Not sure? Measure your foot</h2>
+        <ol>
+          <li>Stand on a sheet of paper with your heel against a wall.</li>
+          <li>Mark the tip of your longest toe.</li>
+          <li>Measure from the wall to the mark. Use the longer foot.</li>
+        </ol>
+        <p>Sizes are a close estimate. Some shoes run slightly large or small.</p>
+      </div>
+      <div class="ruler">
+        <label for="foot">Foot length: <output id="foot-value" for="foot"></output></label>
+        <input type="range" id="foot" min="17" max="29" step="0.1" value="26.5">
+        <p class="result">EU <strong id="foot-size"></strong></p>
+        <button type="button" class="cta" id="use-size"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band foot">
+    <p class="logo">Shoe Store</p>
+    <nav aria-label="Footer">
+      <a href="#categories">Categories</a>
+      <a href="#shoes">Shoes</a>
+      <a href="#size-guide">Size guide</a>
+      <a href="#main">Back to top</a>
+    </nav>
+  </footer>
+
+  <noscript><p class="band">Please turn on JavaScript to see the shoes.</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>
