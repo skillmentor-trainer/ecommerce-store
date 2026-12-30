@@ -6,30 +6,30 @@ const CURRENCY = 'Rs';
 // Each colour is [name, main colour, second colour].
 const SHOES = [
   { name: 'Classic Runner', shape: 'runner', tags: ['Men', 'Women', 'Sports'], price: 9500, from: 38, to: 45, soldOut: [40, 45],
-    colours: [['White and coral', '#fbfaf7', '#ff8a6b'], ['Teal and sand', '#0f4c4a', '#e3c9a8'], ['Black and grey', '#2b2b2d', '#8d9492']] },
+    colours: [['White and blue', '#f7f7fa', '#1b35e0'], ['Black and red', '#2b2528', '#d42d18'], ['Sky and navy', '#8fc7ee', '#16245e']] },
   { name: 'Canvas High-top', shape: 'hightop', tags: ['Men', 'Women', 'Casual'], price: 6800, from: 36, to: 45, soldOut: [37, 43],
-    colours: [['Teal', '#17706c', '#ffffff'], ['Coral', '#f0714f', '#ffffff'], ['Black', '#2b2b2d', '#ffffff']] },
+    colours: [['Red', '#d42d18', '#ffffff'], ['Blue', '#1b35e0', '#ffffff'], ['Black', '#2b2528', '#ffffff']] },
   { name: 'Cap-toe Oxford', shape: 'oxford', tags: ['Men', 'Formal'], price: 14500, from: 40, to: 46, soldOut: [41],
     colours: [['Brown', '#7a3b1e', '#4a2110'], ['Black', '#2f2a2d', '#141113']] },
   { name: 'Ballet Flat', shape: 'flat', tags: ['Women', 'Formal'], price: 5900, from: 36, to: 41, soldOut: [36, 39],
-    colours: [['Burgundy', '#8c2f3f', '#5e1b28'], ['Teal', '#17706c', '#0a3735'], ['Black', '#2f2a2d', '#141113']] },
+    colours: [['Blue', '#1b35e0', '#0f1f94'], ['Red', '#d42d18', '#8f1a0b'], ['Black', '#2f2a2d', '#141113']] },
   { name: 'Two-strap Sneaker', shape: 'strap', tags: ['Kids', 'Casual'], price: 4200, from: 28, to: 35, soldOut: [30],
-    colours: [['Yellow and teal', '#f8c95a', '#17706c'], ['Pink and burgundy', '#f5b5b5', '#8c2f3f']] },
+    colours: [['Yellow and blue', '#ffc42e', '#1b35e0'], ['Pink and red', '#ff9db0', '#d42d18']] },
   { name: 'Chelsea Boot', shape: 'boot', tags: ['Men', 'Women', 'Casual'], price: 16900, from: 37, to: 46, soldOut: [38, 42, 44],
     colours: [['Tan', '#b8743a', '#5b3214'], ['Black', '#2f2a2d', '#5d5458']] },
   { name: 'Court Trainer', shape: 'runner', tags: ['Women', 'Sports'], price: 8700, from: 36, to: 42, soldOut: [38],
-    colours: [['Pink and burgundy', '#f5b5b5', '#8c2f3f'], ['White and black', '#fbfaf7', '#2b2b2d']] },
+    colours: [['Pink and red', '#ffb3c0', '#d42d18'], ['White and black', '#f7f7fa', '#2b2528']] },
   { name: 'Junior Runner', shape: 'runner', tags: ['Kids', 'Sports'], price: 4900, from: 29, to: 36, soldOut: [33],
-    colours: [['Teal and yellow', '#17706c', '#f8c95a'], ['Coral and white', '#f0714f', '#ffffff']] },
+    colours: [['Blue and yellow', '#1b35e0', '#ffc42e'], ['Red and white', '#d42d18', '#ffffff']] },
 ];
 
 const CATEGORIES = [
-  { name: 'Men', shape: 'oxford', colours: ['#7a3b1e', '#4a2110'], back: 'var(--sand)', text: 'var(--ink)' },
-  { name: 'Women', shape: 'flat', colours: ['#8c2f3f', '#5e1b28'], back: 'var(--peach)', text: 'var(--ink)' },
-  { name: 'Kids', shape: 'strap', colours: ['#f8c95a', '#ff8a6b'], back: 'var(--main)', text: 'var(--white)' },
-  { name: 'Sports', shape: 'runner', colours: ['#fbfaf7', '#0f4c4a'], back: 'var(--accent)', text: 'var(--ink)' },
-  { name: 'Casual', shape: 'hightop', colours: ['#17706c', '#ffffff'], back: 'var(--soft)', text: 'var(--ink)' },
-  { name: 'Formal', shape: 'oxford', colours: ['#3d3539', '#171315'], back: '#e4e2de', text: 'var(--ink)' },
+  { name: 'Men', shape: 'oxford', colours: ['#7a3b1e', '#4a2110'], back: '#ffdcd3', text: '#1f1014' },
+  { name: 'Women', shape: 'flat', colours: ['#d42d18', '#8f1a0b'], back: '#c9d6ff', text: '#1f1014' },
+  { name: 'Kids', shape: 'strap', colours: ['#ffc42e', '#1b35e0'], back: '#d42d18', text: '#ffffff' },
+  { name: 'Sports', shape: 'runner', colours: ['#f7f7fa', '#d42d18'], back: '#1b35e0', text: '#ffffff' },
+  { name: 'Casual', shape: 'hightop', colours: ['#1b35e0', '#ffffff'], back: '#ffb9a9', text: '#1f1014' },
+  { name: 'Formal', shape: 'oxford', colours: ['#3d3539', '#171315'], back: '#e9e4e5', text: '#1f1014' },
 ];
 
 const SIZES = { adult: [36, 46], kids: [28, 35] };
@@ -118,20 +118,20 @@ const box = (x, y, w, h, front, lid, label) => `
   <rect x="${x - 9}" y="${y}" width="${w + 18}" height="6" fill="#fff" opacity=".35"/>
   ${label}`;
 
-const heroArt = `<svg viewBox="0 0 640 560" role="img" aria-label="A white and coral running shoe standing on two shoeboxes">
-  <path d="M-2000 520H2640V562H-2000Z" fill="var(--main-deep)"/>
-  <path d="M70 520H640L590 546H50Z" fill="var(--main-darkest)"/>
-  ${box(70, 392, 480, 140, 'var(--accent)', '#ffa58c', `
-    <g fill="var(--ink)" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
+const heroArt = `<svg viewBox="0 0 640 560" role="img" aria-label="A white and blue running shoe standing on two shoeboxes">
+  <path d="M-2000 520H2640V562H-2000Z" fill="#a81f0e"/>
+  <path d="M70 520H640L590 546H50Z" fill="#7f1608"/>
+  ${box(70, 392, 480, 140, '#1b35e0', '#3a53f5', `
+    <g fill="#fff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
       <text x="100" y="496" font-size="46">Shoe Store</text></g>`)}
-  ${box(112, 258, 420, 134, 'var(--sand)', '#fbf5ec', `
+  ${box(112, 258, 420, 134, '#ffdcd3', '#fff0ec', `
     <rect x="142" y="312" width="222" height="66" fill="#fff"/>
-    <g fill="var(--ink)" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
+    <g fill="#1f1014" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
       <text x="154" y="339" font-size="23">Classic Runner</text>
-      <text x="154" y="365" font-size="19" font-weight="600">White and coral</text>
+      <text x="154" y="365" font-size="19" font-weight="600">White and blue</text>
       <text x="352" y="339" font-size="17" text-anchor="end">EU</text>
       <text x="352" y="370" font-size="34" text-anchor="end" id="box-size">42</text></g>`)}
-  <g transform="translate(36 -8) scale(1.36)">${DRAW.runner('#fbfaf7', '#ff8a6b')}</g>
+  <g transform="translate(36 -8) scale(1.36)">${DRAW.runner('#f7f7fa', '#1b35e0')}</g>
 </svg>`;
 
 // ---------- Page behaviour ----------
