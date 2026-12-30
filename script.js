@@ -24,12 +24,12 @@ const SHOES = [
 ];
 
 const CATEGORIES = [
-  { name: 'Men', shape: 'oxford', colours: ['#7a3b1e', '#4a2110'], back: '#ffdcd3', text: '#1f1014' },
-  { name: 'Women', shape: 'flat', colours: ['#d42d18', '#8f1a0b'], back: '#c9d6ff', text: '#1f1014' },
-  { name: 'Kids', shape: 'strap', colours: ['#ffc42e', '#1b35e0'], back: '#d42d18', text: '#ffffff' },
-  { name: 'Sports', shape: 'runner', colours: ['#f7f7fa', '#d42d18'], back: '#1b35e0', text: '#ffffff' },
-  { name: 'Casual', shape: 'hightop', colours: ['#1b35e0', '#ffffff'], back: '#ffb9a9', text: '#1f1014' },
-  { name: 'Formal', shape: 'oxford', colours: ['#3d3539', '#171315'], back: '#e9e4e5', text: '#1f1014' },
+  { name: 'Men', shape: 'oxford', colours: ['#7a3b1e', '#4a2110'], back: '#d9f2e1', text: '#10211a' },
+  { name: 'Women', shape: 'flat', colours: ['#d42d18', '#8f1a0b'], back: '#bfe6cc', text: '#10211a' },
+  { name: 'Kids', shape: 'strap', colours: ['#ffc42e', '#1b35e0'], back: '#075c31', text: '#ffffff' },
+  { name: 'Sports', shape: 'runner', colours: ['#f7f7fa', '#d42d18'], back: '#0b7a43', text: '#ffffff' },
+  { name: 'Casual', shape: 'hightop', colours: ['#1b35e0', '#ffffff'], back: '#cbeed6', text: '#10211a' },
+  { name: 'Formal', shape: 'oxford', colours: ['#3d3539', '#171315'], back: '#e6ebe8', text: '#10211a' },
 ];
 
 const SIZES = { adult: [36, 46], kids: [28, 35] };
@@ -119,12 +119,12 @@ const box = (x, y, w, h, front, lid, label) => `
   ${label}`;
 
 const heroArt = `<svg viewBox="0 0 640 560" role="img" aria-label="A white and blue running shoe standing on two shoeboxes">
-  <path d="M-2000 520H2640V562H-2000Z" fill="#a81f0e"/>
-  <path d="M70 520H640L590 546H50Z" fill="#7f1608"/>
-  ${box(70, 392, 480, 140, '#1b35e0', '#3a53f5', `
+  <path d="M-2000 520H2640V562H-2000Z" fill="#075c31"/>
+  <path d="M70 520H640L590 546H50Z" fill="#054524"/>
+  ${box(70, 392, 480, 140, '#10211a', '#21392e', `
     <g fill="#fff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
       <text x="100" y="496" font-size="46">Shoe Store</text></g>`)}
-  ${box(112, 258, 420, 134, '#ffdcd3', '#fff0ec', `
+  ${box(112, 258, 420, 134, '#d9f2e1', '#f1fbf4', `
     <rect x="142" y="312" width="222" height="66" fill="#fff"/>
     <g fill="#1f1014" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700">
       <text x="154" y="339" font-size="23">Classic Runner</text>
