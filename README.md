@@ -14,6 +14,7 @@ This is my first GitHub project.
 - [x] Browse by category: men, women, kids, sports, casual and formal
 - [x] Pick a size and see only the shoes in stock in that size
 - [x] Size guide that turns foot length into an EU size
+- [ ] Contact us page: the page and form are built, but it still needs the real contact details and a form service
 - [ ] Search by name or brand
 - [ ] Filter by colour, brand and price
 - [ ] Product page with photos, description and price
@@ -45,9 +46,11 @@ The landing page is plain HTML, CSS and JavaScript, with no framework. Its fonts
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | The page and its text |
+| `index.html` | The landing page and its text |
+| `contact.html` | The Contact us page and its text |
 | `styles.css` | Colours, fonts and layout |
 | `script.js` | The shoes, the currency, the drawings and the filters |
+| `contact.js` | The contact details, the form service address and the message form |
 
 The server and database for orders and accounts are not decided yet.
 
@@ -63,6 +66,8 @@ cd ecommerce-store
 Then open `index.html` in your browser. There is nothing to install.
 
 To change the shoes, prices or stock, edit the `SHOES` list at the top of `script.js`.
+
+To show the store's contact details and turn on the message form, fill in `CONTACT` and `FORM_URL` at the top of `contact.js`. These are public, so use the store's details, not personal ones.
 
 ## Roadmap
 

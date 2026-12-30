@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us - Shoe Store</title>
+  <meta name="description" content="Ask us about sizes, stock or delivery before you buy.">
+  <meta name="theme-color" content="#d42d18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top band">
+    <a class="logo" href="index.html">Shoe Store</a>
+    <nav aria-label="Main">
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#shoes">Shoes</a>
+      <a href="index.html#size-guide">Size guide</a>
+      <a href="contact.html" aria-current="page">Contact us</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hello band" aria-labelledby="contact-title">
+      <div>
+        <h1 id="contact-title">Contact us</h1>
+        <p>Ask about sizes, stock or delivery before you buy.</p>
+      </div>
+      <svg viewBox="20 0 380 208" aria-hidden="true">
+        <ellipse cx="205" cy="197" rx="182" ry="8" fill="#000" opacity=".18"/>
+        <path d="M150 40 164 6C176 0 190 4 194 16L214 90Z" fill="#1b35e0"/><path d="M150 40 164 6C176 0 190 4 194 16L214 90Z" fill="#000" opacity=".25"/>
+        <path d="M66 168C58 120 64 66 62 22 92 12 136 12 172 20 178 58 196 92 232 106 262 116 330 112 356 168Z" fill="#1b35e0"/>
+        <path d="M66 168C62 144 62 120 64 96 80 120 84 146 86 168Z" fill="#000" opacity=".2"/>
+        <path d="M232 106C214 122 204 144 202 168" stroke="#fff" stroke-width="3" stroke-dasharray="7 5" fill="none" opacity=".75"/>
+        <circle cx="112" cy="72" r="25" fill="#fff"/><circle cx="112" cy="72" r="14" fill="#1b35e0"/>
+        <path d="M178 32 154 38M182 54 158 62M192 76 168 86M208 95 186 108M232 107 214 124" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <path d="M284 113C326 116 350 138 358 170L272 170C270 146 272 126 284 113Z" fill="#fff"/>
+        <path d="M284 113C326 116 350 138 358 170L330 170C326 144 310 124 284 113Z" fill="#000" opacity=".08"/>
+        <path d="M54 164H362C370 166 372 192 358 196H62C48 194 48 168 54 164Z" fill="#fff"/>
+        <path d="M51 178H367" stroke="#1b35e0" stroke-width="5"/>
+      </svg>
+    </section>
+
+    <div class="contact band">
+      <section aria-labelledby="form-title">
+        <h2 id="form-title">Send a message</h2>
+        <p class="notice" id="not-connected" hidden>This form isn't connected yet, so messages can't be delivered.</p>
+        <noscript><p class="notice">Please turn on JavaScript to send a message.</p></noscript>
+
+        <form id="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="email-hint email-error">
+            <p class="hint" id="email-hint">We'll reply to this address.</p>
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" maxlength="2000" required aria-describedby="message-hint message-error"></textarea>
+            <p class="hint" id="message-hint">If it's about a shoe, include its name and your EU size.</p>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button class="cta" id="send" disabled>Send message</button>
+          <p class="status" id="status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+
+      <section class="details" aria-labelledby="details-title">
+        <h2 id="details-title">Other ways to reach us</h2>
+        <dl id="details" hidden></dl>
+        <p id="no-details">Our email, phone number and opening hours will be listed here soon.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="band foot">
+    <p class="logo">Shoe Store</p>
+    <nav aria-label="Footer">
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#shoes">Shoes</a>
+      <a href="index.html#size-guide">Size guide</a>
+      <a href="contact.html" aria-current="page">Contact us</a>
+      <a href="#main">Back to top</a>
+    </nav>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

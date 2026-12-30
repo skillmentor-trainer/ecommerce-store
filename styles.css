@@ -34,7 +34,7 @@ button { font: 600 16px/1 var(--text); cursor: pointer; color: inherit; }
 .logo { font-size: 28px; color: inherit; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; column-gap: 24px; }
 nav a { color: inherit; font-weight: 500; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
-nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
 
 /* Hero */
 .hero { margin-top: -1px; overflow: hidden; background: var(--red); color: var(--white); padding-block: clamp(12px, 2vw, 28px) 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-areas: "text art" "pick art"; column-gap: clamp(24px, 4vw, 64px); row-gap: 28px; }
@@ -44,7 +44,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decor
 .hero-art { grid-area: art; align-self: end; }
 .hero-art svg { overflow: visible; } /* lets the floor run to the page edges */
 .picker { grid-area: pick; padding-bottom: clamp(32px, 5vw, 72px); }
-.top :focus-visible, .hero :focus-visible, .foot :focus-visible { outline-color: var(--white); }
+.top :focus-visible, .hero :focus-visible, .hello :focus-visible, .foot :focus-visible { outline-color: var(--white); }
 
 .group { display: inline-flex; gap: 4px; }
 .group.wrap { flex-wrap: wrap; gap: 8px; }
@@ -100,6 +100,35 @@ nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decor
 .result { font: 700 40px/1 var(--title); margin: 12px 0 22px; }
 .result strong { font-size: clamp(88px, 12vw, 136px); line-height: .9; color: var(--red); }
 
+/* Contact page */
+.hello { margin-top: -1px; padding-block: clamp(12px, 2vw, 28px) 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 24px clamp(24px, 4vw, 64px); align-items: end; color: var(--white); background: linear-gradient(to top, var(--red-deep) 30px, var(--red) 30px); }
+.hello > div { padding-bottom: clamp(56px, 7vw, 88px); }
+.hello h1 { font-size: clamp(52px, 8vw, 104px); line-height: .92; }
+.hello p { margin-top: 18px; font-size: 19px; }
+.contact { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px clamp(32px, 6vw, 96px); align-items: start; }
+.contact [hidden] { display: none; }
+.notice { margin-top: 20px; padding: 14px 18px; background: var(--blush); font-weight: 500; }
+.field { margin-top: 24px; }
+.field label { display: block; margin-bottom: 6px; font-weight: 600; }
+.field input, .field textarea { display: block; width: 100%; min-height: 52px; padding: 12px 14px; font: inherit; color: inherit; background: var(--white); border: 2px solid var(--ink); border-radius: 0; }
+.field textarea { resize: vertical; }
+.field [aria-invalid=true] { border-color: var(--red); }
+.hint { margin-top: 6px; color: var(--grey); font-size: 15px; }
+.error { margin-top: 6px; color: var(--red-deep); font-weight: 600; }
+.error:empty, .status:empty { display: none; }
+.contact .cta { margin-top: 28px; }
+.contact .cta:disabled { background: var(--grey); cursor: default; }
+.status { margin-top: 20px; padding: 14px 18px; font-weight: 500; }
+.status.good { background: var(--blue); color: var(--white); }
+.status.bad { background: var(--blush); }
+.details { background: var(--blush); padding: clamp(24px, 3vw, 40px); }
+.details h2 { font-size: clamp(30px, 3.4vw, 40px); }
+.details > p { margin-top: 16px; }
+.details dl { margin: 8px 0 0; }
+.details dt { margin-top: 18px; font-weight: 600; }
+.details dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
+.details a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-underline-offset: 4px; }
+
 /* Footer */
 .foot { background: var(--ink); color: var(--white); padding-block: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; }
 
@@ -112,7 +141,9 @@ nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decor
   .sizes { max-width: none; }
   .hero-art { max-width: 520px; width: 100%; margin-inline: auto; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .guide { grid-template-columns: minmax(0, 1fr); }
+  .guide, .hello, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hello > div { padding-bottom: 0; }
+  .hello svg { max-width: 300px; margin-left: auto; }
 }
 @media (max-width: 480px) {
   nav { column-gap: 18px; }
